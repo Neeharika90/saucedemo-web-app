@@ -1,0 +1,89 @@
+{
+  "timestamp": "2025-09-02T17:01:30.521751+00:00",
+  "status": "success",
+  "output_file": "C:\\nomiso_practice\\saucedemo_sample - ReAct\\tests\\generated_testcases.py",
+  "configuration": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.2,
+    "max_tokens": 8000,
+    "required_flows": [
+      "flow_1",
+      "flow_2",
+      "flow_3"
+    ],
+    "react_enabled": true,
+    "max_reasoning_iterations": 5
+  },
+  "performance": {
+    "total_duration": 39.361626625061035,
+    "operations": {
+      "load_json_files": {
+        "duration": 0.0019636154174804688,
+        "timestamp": "2025-09-02T17:00:51.157147+00:00"
+      },
+      "react_cycle": {
+        "duration": 0.0011036396026611328,
+        "timestamp": "2025-09-02T17:00:51.158251+00:00"
+      },
+      "validate_json": {
+        "duration": 0.0,
+        "timestamp": "2025-09-02T17:00:51.159261+00:00"
+      },
+      "openai_api_call": {
+        "duration": 39.35176110267639,
+        "timestamp": "2025-09-02T17:01:30.514066+00:00"
+      },
+      "process_content": {
+        "duration": 0.004031181335449219,
+        "timestamp": "2025-09-02T17:01:30.518984+00:00"
+      },
+      "save_tests": {
+        "duration": 0.0027670860290527344,
+        "timestamp": "2025-09-02T17:01:30.521751+00:00"
+      }
+    },
+    "operation_count": 6
+  },
+  "react_insights": {
+    "total_iterations": 1,
+    "steps_executed": 5,
+    "learning_cache_size": 1,
+    "final_confidence": 0.0,
+    "execution_history": [
+      {
+        "state": "observe",
+        "timestamp": "2025-09-02T22:30:51.158251",
+        "confidence": 0.0,
+        "result_summary": "{'data_completeness': {'score': 1.0, 'missing_fields': [], 'total_expected': 8}, 'data_quality': {'s..."
+      },
+      {
+        "state": "think",
+        "timestamp": "2025-09-02T22:30:51.158251",
+        "confidence": 0.85,
+        "result_summary": "{'reasoning': 'Based on the observation, the data appears complete and ready for test generation.', ..."
+      },
+      {
+        "state": "act",
+        "timestamp": "2025-09-02T22:30:51.158251",
+        "confidence": 0.0,
+        "result_summary": "[{'status': 'completed', 'action': 'validate_data', 'result': 'Data validation completed successfull..."
+      },
+      {
+        "state": "reflect",
+        "timestamp": "2025-09-02T22:30:51.158251",
+        "confidence": 0.0,
+        "result_summary": "{'success_assessment': 'Actions executed successfully with good results', 'lessons_learned': [{'key'..."
+      },
+      {
+        "state": "learn",
+        "timestamp": "2025-09-02T22:30:51.158251",
+        "confidence": 0.0,
+        "result_summary": "{'strategy_adjustments': {'validation_priority': 'high'}, 'learning_insights': [{'key': 'data_valida..."
+      }
+    ]
+  },
+  "file_stats": {
+    "size_bytes": 5992,
+    "lines": 125
+  }
+}

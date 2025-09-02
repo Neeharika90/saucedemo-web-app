@@ -1,0 +1,38 @@
+{
+  "environment": "prod",
+  "debug": false,
+  "database": {
+    "host": "prod-db.example.com",
+    "port": 5432,
+    "name": "saucedemo_prod",
+    "user": "prod_user",
+    "password": "{{ENV_DB_PASSWORD}}"
+  },
+  "api": {
+    "base_url": "https://api.saucedemo.com",
+    "timeout": 60,
+    "retry_attempts": 5,
+    "api_key": "{{ENV_API_KEY}}"
+  },
+  "test": {
+    "headless": true,
+    "implicit_wait": 20,
+    "page_load_timeout": 60,
+    "screenshot_on_failure": true,
+    "video_recording": true,
+    "parallel_execution": true,
+    "max_workers": 8
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "json",
+    "file_path": "/var/log/test_automation/prod.log",
+    "max_file_size": 100,
+    "backup_count": 10
+  },
+  "security": {
+    "encryption_key": "{{ENV_ENCRYPTION_KEY}}",
+    "ssl_verify": true,
+    "allowed_hosts": ["saucedemo.com", "api.saucedemo.com"]
+  }
+}

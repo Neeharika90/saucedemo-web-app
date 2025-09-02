@@ -1,0 +1,206 @@
+{
+  "functional_flow": {
+    "flow_1": {
+      "name": "Valid Login + Add Product + Checkout + Payment Success",
+      "description": "Complete successful checkout flow from login to order confirmation",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to login page",
+          "page": "login_page",
+          "locators": ["username_input", "password_input", "login_button"],
+          "data": {
+            "username": "standard_user",
+            "password": "secret_sauce"
+          },
+          "expected_result": "Redirected to products page after successful login"
+        },
+        {
+          "step": 2,
+          "action": "Add product to cart",
+          "page": "products_page",
+          "locators": ["add_to_cart_button", "cart_badge"],
+          "data": {
+            "item_index": 1
+          },
+          "expected_result": "Product added to cart, cart badge count increases"
+        },
+        {
+          "step": 3,
+          "action": "Navigate to cart",
+          "page": "products_page",
+          "locators": ["cart_link"],
+          "expected_result": "Redirected to cart page with added product visible"
+        },
+        {
+          "step": 4,
+          "action": "Proceed to checkout",
+          "page": "cart_page",
+          "locators": ["checkout_button"],
+          "expected_result": "Redirected to checkout information page"
+        },
+        {
+          "step": 5,
+          "action": "Fill customer information",
+          "page": "checkout_page",
+          "locators": ["first_name_input", "last_name_input", "postal_code_input", "continue_button"],
+          "data": {
+            "first_name": "John",
+            "last_name": "Doe",
+            "postal_code": "12345"
+          },
+          "expected_result": "Redirected to checkout overview page"
+        },
+        {
+          "step": 6,
+          "action": "Complete checkout",
+          "page": "overview_page",
+          "locators": ["finish_button"],
+          "expected_result": "Redirected to confirmation page"
+        },
+        {
+          "step": 7,
+          "action": "Verify success message",
+          "page": "confirmation_page",
+          "locators": ["complete_header", "complete_text"],
+          "assertion": "Thank you for your order!",
+          "expected_result": "Order confirmation message displayed successfully"
+        }
+      ],
+      "success_criteria": "Order confirmation message contains 'Thank you for your order!'"
+    },
+    "flow_2": {
+      "name": "Invalid Login",
+      "description": "Login failure scenario with invalid credentials",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to login page",
+          "page": "login_page",
+          "locators": ["username_input", "password_input", "login_button"],
+          "expected_result": "Login page loaded with empty form fields"
+        },
+        {
+          "step": 2,
+          "action": "Enter invalid credentials",
+          "page": "login_page",
+          "locators": ["username_input", "password_input"],
+          "data": {
+            "username": "invalid_user",
+            "password": "invalid_password"
+          },
+          "expected_result": "Invalid credentials entered in form fields"
+        },
+        {
+          "step": 3,
+          "action": "Submit login form",
+          "page": "login_page",
+          "locators": ["login_button"],
+          "expected_result": "Login button clicked with invalid credentials"
+        },
+        {
+          "step": 4,
+          "action": "Verify error message",
+          "page": "login_page",
+          "locators": ["error_message", "error_message_container"],
+          "assertion": "Epic sadface: Username and password do not match any user in this service",
+          "expected_result": "Error message displayed for invalid login attempt"
+        },
+        {
+          "step": 5,
+          "action": "Verify user remains on login page",
+          "page": "login_page",
+          "locators": ["username_input", "password_input", "login_button"],
+          "expected_result": "User stays on login page after failed login attempt"
+        }
+      ],
+      "success_criteria": "Error message contains 'Epic sadface: Username and password do not match...' and user remains on login page"
+    },
+    "flow_3": {
+      "name": "Login + Add 2 Products + Checkout + Checkout Step Two",
+      "description": "Complete flow from login to checkout step two with multiple products",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to login page",
+          "page": "login_page",
+          "locators": ["username_input", "password_input", "login_button"],
+          "data": {
+            "username": "standard_user",
+            "password": "secret_sauce"
+          },
+          "expected_result": "Redirected to products page after successful login"
+        },
+        {
+          "step": 2,
+          "action": "Add first product to cart",
+          "page": "products_page",
+          "locators": ["add_to_cart_button", "cart_badge"],
+          "data": {
+            "product_position": 0
+          },
+          "expected_result": "First product added to cart, cart badge count increases to 1"
+        },
+        {
+          "step": 3,
+          "action": "Add second product to cart",
+          "page": "products_page",
+          "locators": ["add_to_cart_button", "cart_badge"],
+          "data": {
+            "product_position": 1
+          },
+          "expected_result": "Second product added to cart, cart badge count increases to 2"
+        },
+        {
+          "step": 4,
+          "action": "Navigate to cart",
+          "page": "products_page",
+          "locators": ["cart_link"],
+          "expected_result": "Redirected to cart page with both products visible"
+        },
+        {
+          "step": 5,
+          "action": "Verify both products in cart",
+          "page": "cart_page",
+          "locators": ["cart_item", "cart_item_name", "cart_item_price"],
+          "expected_result": "Two products displayed in cart with correct names and prices"
+        },
+        {
+          "step": 6,
+          "action": "Proceed to checkout",
+          "page": "cart_page",
+          "locators": ["checkout_button"],
+          "expected_result": "Redirected to checkout information page"
+        },
+        {
+          "step": 7,
+          "action": "Fill customer information",
+          "page": "checkout_page",
+          "locators": ["first_name_input", "last_name_input", "postal_code_input", "continue_button"],
+          "data": {
+            "first_name": "Jane",
+            "last_name": "Smith",
+            "postal_code": "54321"
+          },
+          "expected_result": "Redirected to checkout overview page (step two)"
+        },
+        {
+          "step": 8,
+          "action": "Verify checkout overview (step two)",
+          "page": "overview_page",
+          "locators": ["inventory_item_name", "inventory_item_price", "subtotal_label", "tax_label", "total_label"],
+          "expected_result": "Checkout overview page displays both products with correct pricing breakdown"
+        },
+        {
+          "step": 9,
+          "action": "Verify total calculation",
+          "page": "overview_page",
+          "locators": ["subtotal_label", "tax_label", "total_label"],
+          "assertion": "Verify total calculation",
+          "expected_result": "Total amount correctly calculated including tax"
+        }
+      ],
+      "success_criteria": "Successfully navigated to checkout step two with 2 products and verified pricing breakdown"
+    }
+  }
+}

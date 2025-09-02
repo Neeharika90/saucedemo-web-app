@@ -1,0 +1,283 @@
+{
+    "locators": {
+      "login_page": {
+        "username_input": {
+          "element_type": "input",
+          "value": "#user-name",
+          "description": "Username input field for login authentication"
+        },
+        "password_input": {
+          "element_type": "input",
+          "value": "#password",
+          "description": "Password input field for login authentication"
+        },
+        "login_button": {
+          "element_type": "button",
+          "value": "#login-button",
+          "description": "Submit button to authenticate user credentials"
+        },
+        "error_message": {
+          "element_type": "div",
+          "value": ".error-message-container",
+          "description": "Error message container displayed for failed login attempts"
+        },
+        "error_message_container": {
+          "element_type": "div",
+          "value": ".error-message-container",
+          "description": "Container wrapper for login error messages"
+        },
+        "login_logo": {
+          "element_type": "div",
+          "value": ".login_logo",
+          "description": "Application logo displayed on login page"
+        }
+      },
+      "products_page": {
+        "inventory_container": {
+          "element_type": "div",
+          "value": "#inventory_container",
+          "description": "Main container holding all product inventory items"
+        },
+        "inventory_items": {
+          "element_type": "div",
+          "value": ".inventory_item",
+          "description": "Individual product item containers in the inventory"
+        },
+        "inventory_item_name": {
+          "element_type": "div",
+          "value": ".inventory_item_name",
+          "description": "Product name label for each inventory item"
+        },
+        "inventory_item_price": {
+          "element_type": "div",
+          "value": ".inventory_item_price",
+          "description": "Product price label for each inventory item"
+        },
+        "inventory_item_desc": {
+          "element_type": "div",
+          "value": ".inventory_item_desc",
+          "description": "Product description text for each inventory item"
+        },
+        "add_to_cart_button": {
+          "element_type": "button",
+          "value": ".btn_inventory",
+          "description": "Button to add product to shopping cart"
+        },
+        "remove_button": {
+          "element_type": "button",
+          "value": ".btn_inventory",
+          "description": "Button to remove product from shopping cart"
+        },
+        "cart_badge": {
+          "element_type": "span",
+          "value": ".shopping_cart_badge",
+          "description": "Shopping cart item count indicator badge (appears after adding items)"
+        },
+        "cart_link": {
+          "element_type": "a",
+          "value": ".shopping_cart_link",
+          "description": "Navigation link to shopping cart page"
+        },
+        "sort_container": {
+          "element_type": "select",
+          "value": ".product_sort_container",
+          "description": "Dropdown for sorting inventory products"
+        },
+        "menu_button": {
+          "element_type": "button",
+          "value": "#react-burger-menu-btn",
+          "description": "Hamburger menu button to open sidebar navigation"
+        },
+        "logout_link": {
+          "element_type": "a",
+          "value": "#logout_sidebar_link",
+          "description": "Logout link in the sidebar navigation menu (visible after menu expansion)"
+        },
+        "page_title": {
+          "element_type": "span",
+          "value": ".title",
+          "description": "Page title displaying current page name"
+        }
+      },
+      "cart_page": {
+        "cart_container": {
+          "element_type": "div",
+          "value": "#cart_contents_container",
+          "description": "Main container for shopping cart contents"
+        },
+        "cart_items": {
+          "element_type": "div",
+          "value": ".cart_item",
+          "description": "Individual items in the shopping cart"
+        },
+        "cart_item_name": {
+          "element_type": "div",
+          "value": ".inventory_item_name",
+          "description": "Product name for items in cart"
+        },
+        "cart_item_price": {
+          "element_type": "div",
+          "value": ".inventory_item_price",
+          "description": "Product price for items in cart"
+        },
+        "cart_item_quantity": {
+          "element_type": "div",
+          "value": ".cart_quantity",
+          "description": "Quantity indicator for cart items"
+        },
+        "remove_cart_button": {
+          "element_type": "button",
+          "value": ".btn_secondary.cart_button",
+          "description": "Button to remove items from shopping cart"
+        },
+        "continue_shopping_button": {
+          "element_type": "button",
+          "value": ".btn_secondary",
+          "description": "Button to return to products page"
+        },
+        "checkout_button": {
+          "element_type": "button",
+          "value": "#checkout",
+          "description": "Button to proceed to checkout process"
+        }
+      },
+      "checkout_page": {
+        "checkout_info_container": {
+          "element_type": "div",
+          "value": "#checkout_info_container",
+          "description": "Container for checkout information form"
+        },
+        "first_name_input": {
+          "element_type": "input",
+          "value": "#first-name",
+          "description": "Input field for customer first name"
+        },
+        "last_name_input": {
+          "element_type": "input",
+          "value": "#last-name",
+          "description": "Input field for customer last name"
+        },
+        "postal_code_input": {
+          "element_type": "input",
+          "value": "#postal-code",
+          "description": "Input field for customer postal code"
+        },
+        "continue_button": {
+          "element_type": "input",
+          "value": "#continue",
+          "description": "Button to continue to checkout overview"
+        },
+        "cancel_button": {
+          "element_type": "button",
+          "value": "#cancel",
+          "description": "Button to cancel checkout and return to cart"
+        }
+      },
+      "overview_page": {
+        "checkout_summary_container": {
+          "element_type": "div",
+          "value": "#checkout_summary_container",
+          "description": "Container for checkout summary information"
+        },
+        "inventory_item_names": {
+          "element_type": "div",
+          "value": ".inventory_item_name",
+          "description": "Product names in checkout summary"
+        },
+        "inventory_item_prices": {
+          "element_type": "div",
+          "value": ".inventory_item_price",
+          "description": "Product prices in checkout summary"
+        },
+        "subtotal_label": {
+          "element_type": "div",
+          "value": ".summary_subtotal_label",
+          "description": "Subtotal amount label in checkout summary"
+        },
+        "tax_label": {
+          "element_type": "div",
+          "value": ".summary_tax_label",
+          "description": "Tax amount label in checkout summary"
+        },
+        "total_label": {
+          "element_type": "div",
+          "value": ".summary_total_label",
+          "description": "Total amount label in checkout summary"
+        },
+        "finish_button": {
+          "element_type": "button",
+          "value": "#finish",
+          "description": "Button to complete the checkout process"
+        },
+        "cancel_overview_button": {
+          "element_type": "button",
+          "value": "#cancel",
+          "description": "Button to cancel checkout from overview page"
+        }
+      },
+      "confirmation_page": {
+        "checkout_complete_container": {
+          "element_type": "div",
+          "value": ".checkout_complete_container",
+          "description": "Container for checkout completion information"
+        },
+        "complete_header": {
+          "element_type": "h2",
+          "value": "h2.complete-header",
+          "description": "Order completion header message"
+        },
+        "complete_text": {
+          "element_type": "div",
+          "value": "div.complete-text",
+          "description": "Order completion confirmation text"
+        },
+        "back_home_button": {
+          "element_type": "button",
+          "value": "button#back-to-products",
+          "description": "Button to return to products page"
+        }
+      }
+    },
+    "page_urls": {
+      "base_url": "https://www.saucedemo.com",
+      "login_page": "https://www.saucedemo.com/",
+      "products_page": "https://www.saucedemo.com/inventory.html",
+      "cart_page": "https://www.saucedemo.com/cart.html",
+      "checkout_page": "https://www.saucedemo.com/checkout-step-one.html",
+      "overview_page": "https://www.saucedemo.com/checkout-step-two.html",
+      "confirmation_page": "https://www.saucedemo.com/checkout-complete.html"
+    },
+    "test_data": {
+      "valid_users": {
+        "standard_user": {
+          "username": "standard_user",
+          "password": "secret_sauce"
+        },
+        "locked_out_user": {
+          "username": "locked_out_user",
+          "password": "secret_sauce"
+        },
+        "problem_user": {
+          "username": "problem_user",
+          "password": "secret_sauce"
+        },
+        "performance_glitch_user": {
+          "username": "performance_glitch_user",
+          "password": "secret_sauce"
+        }
+      },
+      "sample_customer_data": {
+        "first_name": "John",
+        "last_name": "Doe",
+        "postal_code": "12345"
+      }
+    },
+
+    "timeouts": {
+      "page_load": 10,
+      "element_visible": 5,
+      "element_clickable": 5,
+      "form_submission": 3
+    }
+  }
+   

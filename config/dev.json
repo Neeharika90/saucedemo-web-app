@@ -1,0 +1,38 @@
+{
+  "environment": "dev",
+  "debug": true,
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "saucedemo_dev",
+    "user": "dev_user",
+    "password": "dev_password"
+  },
+  "api": {
+    "base_url": "http://localhost:3000",
+    "timeout": 30,
+    "retry_attempts": 3,
+    "api_key": null
+  },
+  "test": {
+    "headless": false,
+    "implicit_wait": 10,
+    "page_load_timeout": 30,
+    "screenshot_on_failure": true,
+    "video_recording": false,
+    "parallel_execution": false,
+    "max_workers": 2
+  },
+  "logging": {
+    "level": "DEBUG",
+    "format": "text",
+    "file_path": "logs/test_automation_dev.log",
+    "max_file_size": 5,
+    "backup_count": 3
+  },
+  "security": {
+    "encryption_key": null,
+    "ssl_verify": false,
+    "allowed_hosts": ["localhost", "127.0.0.1", "0.0.0.0"]
+  }
+}

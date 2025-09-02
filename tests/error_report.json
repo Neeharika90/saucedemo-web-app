@@ -1,0 +1,67 @@
+{
+  "timestamp": "2025-09-02T06:33:28.228906+00:00",
+  "status": "error",
+  "error": "object of type 'int' has no len()",
+  "error_type": "TypeError",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\nomiso_practice\\saucedemo_sample - ReAct\\test_case_generator3.py\", line 1187, in generate_test_cases\n    system_instructions, user_prompt = self._build_enhanced_prompt(combined_data, react_result)\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\nomiso_practice\\saucedemo_sample - ReAct\\test_case_generator3.py\", line 917, in _build_enhanced_prompt\n    - Learning Insights: {len(react_summary.get('learning_cache_size', 0))} lessons captured\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: object of type 'int' has no len()\n",
+  "performance": {
+    "total_duration": 0.01551508903503418,
+    "operations": {
+      "load_json_files": {
+        "duration": 0.003011465072631836,
+        "timestamp": "2025-09-02T06:33:28.219685+00:00"
+      },
+      "react_cycle": {
+        "duration": 0.003538846969604492,
+        "timestamp": "2025-09-02T06:33:28.223224+00:00"
+      },
+      "validate_json": {
+        "duration": 0.0,
+        "timestamp": "2025-09-02T06:33:28.224297+00:00"
+      },
+      "total_execution": {
+        "duration": 0.008964776992797852,
+        "timestamp": "2025-09-02T06:33:28.225639+00:00"
+      }
+    },
+    "operation_count": 4
+  },
+  "react_context": {
+    "total_iterations": 1,
+    "steps_executed": 5,
+    "learning_cache_size": 1,
+    "final_confidence": 0.0,
+    "execution_history": [
+      {
+        "state": "observe",
+        "timestamp": "2025-09-02T12:03:28.222207",
+        "confidence": 0.0,
+        "result_summary": "{'data_completeness': {'score': 1.0, 'missing_fields': [], 'total_expected': 8}, 'data_quality': {'s..."
+      },
+      {
+        "state": "think",
+        "timestamp": "2025-09-02T12:03:28.222207",
+        "confidence": 0.85,
+        "result_summary": "{'reasoning': 'Based on the observation, the data appears complete and ready for test generation.', ..."
+      },
+      {
+        "state": "act",
+        "timestamp": "2025-09-02T12:03:28.222207",
+        "confidence": 0.0,
+        "result_summary": "[{'status': 'completed', 'action': 'validate_data', 'result': 'Data validation completed successfull..."
+      },
+      {
+        "state": "reflect",
+        "timestamp": "2025-09-02T12:03:28.222207",
+        "confidence": 0.0,
+        "result_summary": "{'success_assessment': 'Actions executed successfully with good results', 'lessons_learned': [{'key'..."
+      },
+      {
+        "state": "learn",
+        "timestamp": "2025-09-02T12:03:28.223224",
+        "confidence": 0.0,
+        "result_summary": "{'strategy_adjustments': {'validation_priority': 'high'}, 'learning_insights': [{'key': 'data_valida..."
+      }
+    ]
+  }
+}
